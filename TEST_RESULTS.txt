@@ -1,0 +1,41 @@
+test_all_games (test_agent.Test.test_all_games) ... ok
+test_bonus_match (test_agent.Test.test_bonus_match) ... ok
+test_bonus_not_selected (test_agent.Test.test_bonus_not_selected) ... ok
+test_conflict (test_agent.Test.test_conflict) ... ok
+test_csv_import (test_agent.Test.test_csv_import) ... ok
+test_cutoff (test_agent.Test.test_cutoff) ... ok
+test_forget (test_agent.Test.test_forget) ... ok
+test_future_and_premature (test_agent.Test.test_future_and_premature) ... ok
+test_german_zero (test_agent.Test.test_german_zero) ... ok
+test_history_pages (test_agent.Test.test_history_pages) ... ok
+test_mute (test_agent.Test.test_mute) ... ok
+test_no_lookahead (test_agent.Test.test_no_lookahead) ... ok
+test_notify_and_reopen (test_agent.Test.test_notify_and_reopen) ... ok
+test_ny_parser (test_agent.Test.test_ny_parser) ... ok
+test_old_formats (test_agent.Test.test_old_formats) ... ok
+test_prize_update (test_agent.Test.test_prize_update) ... ok
+test_prizes (test_agent.Test.test_prizes) ... ok
+test_public_history_and_rates (test_agent.Test.test_public_history_and_rates) ... ok
+test_public_history_no_fake_historical_predictions (test_agent.Test.test_public_history_no_fake_historical_predictions) ... ok
+test_reject_duplicate_and_range (test_agent.Test.test_reject_duplicate_and_range) ... ok
+test_result_blocks_ticket (test_agent.Test.test_result_blocks_ticket) ... ok
+test_ticket_and_duplicate (test_agent.Test.test_ticket_and_duplicate) ... ok
+test_timezone (test_agent.Test.test_timezone) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.952s
+
+OK
+
+LIVE CHECK — 2026-12-28 (temporary database, no Telegram requests)
+ej: 1019 dates; 2012-03-23 — 2026-12-25; conflicts=0; next 2026-12-29; model=frequency
+mm: 2569 dates; 2002-05-17 — 2026-12-25; conflicts=0; next 2026-12-29; model=frequency
+pb: 2043 dates; 2010-02-03 — 2026-12-26; conflicts=0; next 2026-12-28; model=uniform
+de: 5076 dates; 1955-10-09 — 2026-12-26; conflicts=0; next 2026-12-30; model=recent
+it: 414 dates; 2025-01-02 — 2026-12-24; conflicts=0; next 2026-12-29; model=uniform
+pl: 3984 dates; 1957-01-27 — 2026-12-26; conflicts=0; next 2026-12-29; model=uniform
+em: 2010 dates; 2004-02-13 — 2026-12-25; conflicts=0; next 2026-12-29; model=frequency
+uk: 52 dates; 2026-07-01 — 2026-12-26; conflicts=0; next 2026-12-30; model=uniform
+oz: 7 dates; 2026-11-10 — 2026-12-22; conflicts=0; next 2026-12-29; model=uniform
+ca: 4 dates; 2026-12-16 — 2026-12-26; conflicts=0; next 2026-12-30; model=uniform
+Live sources: 10/10; stored dates: 17178
